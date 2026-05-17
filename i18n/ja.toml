@@ -1,0 +1,26 @@
+[error.invalid_payload]
+other = "リクエストデータが無効です"
+
+[error.email_exists]
+other = "このメールアドレスは既に登録されています"
+
+[error.invalid_credentials]
+other = "メールアドレスまたはパスワードが正しくありません"
+
+[error.missing_token]
+other = "認証トークンがありません"
+
+[error.invalid_token]
+other = "トークンが無効または期限切れです"
+
+[error.not_found]
+other = "ユーザーが見つかりません"
+
+[error.internal]
+other = "サーバー内部エラー"
+
+[auth.register_success]
+other = "登録が完了しました"
+
+[auth.login_success]
+other = "ログインに成功しました"

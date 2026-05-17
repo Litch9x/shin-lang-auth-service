@@ -1,0 +1,26 @@
+[error.invalid_payload]
+other = "Invalid request payload"
+
+[error.email_exists]
+other = "This email is already registered"
+
+[error.invalid_credentials]
+other = "Invalid email or password"
+
+[error.missing_token]
+other = "Missing authentication token"
+
+[error.invalid_token]
+other = "Invalid or expired token"
+
+[error.not_found]
+other = "User not found"
+
+[error.internal]
+other = "Internal server error"
+
+[auth.register_success]
+other = "Registration successful"
+
+[auth.login_success]
+other = "Login successful"

@@ -1,0 +1,26 @@
+[error.invalid_payload]
+other = "Dữ liệu gửi lên không hợp lệ"
+
+[error.email_exists]
+other = "Email này đã được đăng ký"
+
+[error.invalid_credentials]
+other = "Email hoặc mật khẩu không đúng"
+
+[error.missing_token]
+other = "Thiếu token xác thực"
+
+[error.invalid_token]
+other = "Token không hợp lệ hoặc đã hết hạn"
+
+[error.not_found]
+other = "Không tìm thấy người dùng"
+
+[error.internal]
+other = "Lỗi máy chủ nội bộ"
+
+[auth.register_success]
+other = "Đăng ký thành công"
+
+[auth.login_success]
+other = "Đăng nhập thành công"
